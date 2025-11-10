@@ -89,6 +89,8 @@ solve as a single-port-read needs less wiring.
 
 ## NOTES
 
+These details relate to the original tt09 version and OpenLane used at the time.
+
 PL_TARGET_DENSITY_PCT=95%\
 PL_RESIZER_HOLD_SLACK_MARGIN=0.08\
 GRT_RESIZER_HOLD_SLACK_MARGIN=0.03\
